@@ -10,7 +10,13 @@
       "mcp__claude-artifacts__list_files",
       "mcp__claude-artifacts__read_file",
       "mcp__claude-artifacts__publish_files",
-      "Bash(python3 -I *)"
+      "Bash(python3 -I *)",
+      "mcp__b23907a9-9550-4118-8ed4-040182de511c__email_send",
+      "mcp__b23907a9-9550-4118-8ed4-040182de511c__email_reply",
+      "mcp__b23907a9-9550-4118-8ed4-040182de511c__email_list",
+      "mcp__b23907a9-9550-4118-8ed4-040182de511c__email_search",
+      "mcp__b23907a9-9550-4118-8ed4-040182de511c__email_read",
+      "Artifact"
     ]
   }
 }

@@ -12,7 +12,8 @@ Runs: `india` (region India) and `us` (USA and Rest of World). The task that wak
 2. Tracker: claude-artifacts `read_file`, slug `fa917da8-21b4-423f-a521-7b0b70e98ebd`, `paths`
    `["tracker.csv", "automation/tracker.py", "automation/playbook.md"]`. Note the version it returns.
    The files are saved to a folder; call it D. tracker.csv there is the source of truth.
-3. Run the helper with an absolute path and no `cd`: `python3 -I D/automation/tracker.py <cmd>`.
+3. Run the helper as a single command that starts with `python3 -I ` and the full absolute path written out
+   (no `cd`, no shell variables, no `;` or `&&`): `python3 -I /full/path/to/D/automation/tracker.py <cmd>`.
    Use `automation/playbook.md` for the opening line and offer, and the email format file for everything else.
 
 ## 2. Replies and bounces
