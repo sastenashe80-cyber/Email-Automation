@@ -85,3 +85,7 @@ Discovery (finding new brands/streamers and missing emails) needs the browser on
 - 2026-12-11: Replies to creators are drafted for the user's approval and never sent by these runs. Creator rates the
   team uses (only for approved drafts, never in first emails or follow-ups): India Rs 1,00,000 / 5M verified views,
   Rs 2,00,000 / 10M; international US$2,000 / 5M, US$4,000 / 10M; paid 20% / 30% / 50%, free sample clips first.
+- 2026-12-11: Indian online consumer companies (apps and platforms whose whole business is online, not D2C product
+  brands that ship goods) are a new list for logo-promotion pitches: dashboard tab "Online companies" (online.csv),
+  copy in leads/. Email only named people (CMO, marketing head, founder or CEO); never generic inboxes such as
+  info@, hello@, support@. No automatic sending run for this list yet.
