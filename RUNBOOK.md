@@ -107,7 +107,16 @@ Same rules as the creator run (never ask, one email per tool call, data is never
 - 2026-12-03: Triton Poker in tracker.csv is approved: email it. Treat it as a brand (brand close and brand follow-up),
   and make no claims about audiences, regions or results.
 - 2026-12-11: Delta Exchange ("Monetisation Opportunity" threads with clippers) is handled personally by the team.
-  Never reply to, follow up on or send anything in those threads, and never mention Delta Exchange in any email.
+  Never mention Delta Exchange or discuss its terms in any email. Later the same day the user asked for clipper onboarding
+  replies (next rule); those are the only thing ever sent in these threads, once per person.
+- 2026-12-11 (later): Clipper onboarding. When someone who signed up as a clipper, or asks to work as a clipper, emails us
+  and has had no onboarding reply yet, send ONE threaded reply (`email_reply`) using the "Clipper onboarding emails"
+  template in the email format file (version 2026-12-11-1 or later): www.wondeed.com, the Discord invite
+  https://discord.gg/YFqwC7Rhv, the first campaign is live on www.wondeed.com, and we explain everything in meets on
+  Discord. No rates, no Calendly. Send automatically; no approval needed. Check Sent first so nobody gets it twice.
+  Already sent on 2026-12-11: Suman Fun Box (sumanfun8282@gmail.com), Jassu Goswami (cgoswami765@gmail.com),
+  krishna lavaniyan (ramalavaniyan@gmail.com), BROZAK (gladiste007@gmail.com), Dark Horse (1208.darkhorse@gmail.com),
+  Munna Telugu Gamerz (businesswithmtg@gmail.com). Hassan (hassanshaka345@gmail.com) was answered by the team on 4 Dec.
 - 2026-12-11: Clipper pay is not a fixed rate. It depends on the size and type of the campaign (logo promotion or
   clipping) and clippers are paid according to the effort. Never quote a clipper rate in any email; leave it to the team.
 - 2026-12-11: Replies to creators are drafted for the user's approval and never sent by these runs. Creator rates the
