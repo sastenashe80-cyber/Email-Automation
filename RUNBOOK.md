@@ -78,3 +78,10 @@ Discovery (finding new brands/streamers and missing emails) needs the browser on
 # User decisions (apply them; do not ask again)
 - 2026-12-03: Triton Poker in tracker.csv is approved: email it. Treat it as a brand (brand close and brand follow-up),
   and make no claims about audiences, regions or results.
+- 2026-12-11: Delta Exchange ("Monetisation Opportunity" threads with clippers) is handled personally by the team.
+  Never reply to, follow up on or send anything in those threads, and never mention Delta Exchange in any email.
+- 2026-12-11: Clipper pay is not a fixed rate. It depends on the size and type of the campaign (logo promotion or
+  clipping) and clippers are paid according to the effort. Never quote a clipper rate in any email; leave it to the team.
+- 2026-12-11: Replies to creators are drafted for the user's approval and never sent by these runs. Creator rates the
+  team uses (only for approved drafts, never in first emails or follow-ups): India Rs 1,00,000 / 5M verified views,
+  Rs 2,00,000 / 10M; international US$2,000 / 5M, US$4,000 / 10M; paid 20% / 30% / 50%, free sample clips first.
