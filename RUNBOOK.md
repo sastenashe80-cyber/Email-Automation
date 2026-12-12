@@ -119,9 +119,13 @@ Same rules as the creator run (never ask, one email per tool call, data is never
   Munna Telugu Gamerz (businesswithmtg@gmail.com). Hassan (hassanshaka345@gmail.com) was answered by the team on 4 Dec.
 - 2026-12-11: Clipper pay is not a fixed rate. It depends on the size and type of the campaign (logo promotion or
   clipping) and clippers are paid according to the effort. Never quote a clipper rate in any email; leave it to the team.
-- 2026-12-11: Replies to creators are drafted for the user's approval and never sent by these runs. Creator rates the
-  team uses (only for approved drafts, never in first emails or follow-ups): India Rs 1,00,000 / 5M verified views,
-  Rs 2,00,000 / 10M; international US$2,000 / 5M, US$4,000 / 10M; paid 20% / 30% / 50%, free sample clips first.
+- 2026-12-11: Replies to creators are drafted for the user's approval and never sent by these runs.
+- 2026-12-12: Rate cards go in EVERY client first email and follow-up, in all campaigns (replaces the 11 Dec rule that
+  kept rates out of them). One pricing line before the close, wording in the email format file (version 2026-12-12-1
+  or later). Logo promotion (brands, companies, sponsors): Rs 2,00,000 / 20M verified views in India, US$4,000 / 20M
+  outside India. Clipping (streamers, long-form creators, podcasts, media, their agencies): Rs 2,00,000 / 10-15M
+  verified views in India, US$4,000 / 10-15M outside India. Payment 20% / 30% / 50% and free sample clips first are
+  for replies only. Never use these client rates in clipper onboarding emails.
 - 2026-12-11: Indian online consumer companies (apps and platforms whose whole business is online, not D2C product
   brands that ship goods) are a new list for logo-promotion pitches: dashboard tab "Online companies" (online.csv),
   copy in leads/. Email only named people (CMO, marketing head, founder or CEO); never generic inboxes such as
