@@ -118,7 +118,15 @@ Same rules as the creator run (never ask, one email per tool call, data is never
   krishna lavaniyan (ramalavaniyan@gmail.com), BROZAK (gladiste007@gmail.com), Dark Horse (1208.darkhorse@gmail.com),
   Munna Telugu Gamerz (businesswithmtg@gmail.com). Hassan (hassanshaka345@gmail.com) was answered by the team on 4 Dec.
 - 2026-12-11: Clipper pay is not a fixed rate. It depends on the size and type of the campaign (logo promotion or
-  clipping) and clippers are paid according to the effort. Never quote a clipper rate in any email; leave it to the team.
+  clipping) and clippers are paid according to the effort.
+- 2026-12-12: For the current (first) campaign the only clipper figures allowed are: logo promotion in short-form
+  videos only (no long-form for now, to be explored later), US$3 per 100,000 verified views, minimum payout 200,000
+  views, payment requested anytime and credited within 24 hours. Every reply, to clippers and clients alike, first
+  asks them to register on www.wondeed.com and go through the campaign, and to reply only if something is still
+  unclear (the user wants as little back-and-forth work as possible).
+- 2026-12-12: Never email generic inboxes (care@, support@, info@, hello@, contact@, team@ and similar) in any
+  campaign; mark such rows "No email" (needs a named contact). Applied the same day to every queue and to pending
+  follow-ups: 34 political, 10 sponsors, 27 courses, 7 creators, 1 Clipster brand (CS.MONEY).
 - 2026-12-11: Replies to creators are drafted for the user's approval and never sent by these runs.
 - 2026-12-12: Rate cards go in EVERY client first email and follow-up, in all campaigns (replaces the 11 Dec rule that
   kept rates out of them). One pricing line before the close, wording in the email format file (version 2026-12-12-1
