@@ -121,9 +121,10 @@ Same rules as the creator run (never ask, one email per tool call, data is never
   clipping) and clippers are paid according to the effort.
 - 2026-12-12: For the current (first) campaign the only clipper figures allowed are: logo promotion in short-form
   videos only (no long-form for now, to be explored later), US$3 per 100,000 verified views, minimum payout 200,000
-  views, payment requested anytime and credited within 24 hours. Every reply, to clippers and clients alike, first
-  asks them to register on www.wondeed.com and go through the campaign, and to reply only if something is still
-  unclear (the user wants as little back-and-forth work as possible).
+  views, payment requested anytime and credited within 24 hours. Supply side (clippers) is managed through the
+  website: every clipper reply first asks them to register on www.wondeed.com and go through the campaign, and to
+  reply only if something is still unclear (as little back-and-forth as possible). Demand side (streamers, creators
+  and brands who pay us) is contacted by us and is NEVER asked to register on the website.
 - 2026-12-12: Never email generic inboxes (care@, support@, info@, hello@, contact@, team@ and similar) in any
   campaign; mark such rows "No email" (needs a named contact). Applied the same day to every queue and to pending
   follow-ups: 34 political, 10 sponsors, 27 courses, 7 creators, 1 Clipster brand (CS.MONEY).
