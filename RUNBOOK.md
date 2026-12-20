@@ -116,7 +116,7 @@ Same rules as the creator run (never ask, one email per tool call, data is never
   Discord. No rates, no Calendly. Send automatically; no approval needed. Check Sent first so nobody gets it twice.
   Already sent on 2026-12-11: Suman Fun Box (sumanfun8282@gmail.com), Jassu Goswami (cgoswami765@gmail.com),
   krishna lavaniyan (ramalavaniyan@gmail.com), BROZAK (gladiste007@gmail.com), Dark Horse (1208.darkhorse@gmail.com),
-  Munna Telugu Gamerz (businesswithmtg@gmail.com). Hassan (hassanshaka345@gmail.com) was answered by the team on 4 Dec.
+  Munna Telugu Gamerz (businesswithmtg@gmail.com). Hassan (hassanshaka345@gmail.com) was answered by the team on 4 Dec. Also sent: Sheru Toons, Kahani Junction, Whisper Verse (12 Dec), Storyverse (storyversebussiness441@gmail.com, 20 Dec).
 - 2026-12-11: Clipper pay is not a fixed rate. It depends on the size and type of the campaign (logo promotion or
   clipping) and clippers are paid according to the effort.
 - 2026-12-12: For the current (first) campaign the only clipper figures allowed are: logo promotion in short-form
