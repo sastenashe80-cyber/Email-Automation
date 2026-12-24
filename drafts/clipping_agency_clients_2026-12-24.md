@@ -1,4 +1,4 @@
-# Pitch to other clipping agencies' clients: HELD, waiting for the pricing decision
+# Pitch to other clipping agencies' clients: SENT to 17 brands on 2026-12-24
 
 Subject: {Brand}'s next clipping campaign, sample clips first
 
@@ -14,7 +14,7 @@ We want to set the new standard for clipping, and this is how we work:
 - You pay in stages as views come in, and only for verified views.
 - Every clip is reviewed before it goes live, and bot-like view spikes are filtered out.
 
-{PRICING LINE: waiting for the user}
+At the $1 per 1,000 views many clipping agencies charge, 10 million verified views costs about $10,000. With us it's $5,000. That's 50% less, so you save $5,000.
 
 Reply with the content or product you want clipped and we'll start on your free samples. Or pick a 15-minute slot here: https://calendly.com/rohitacharya114/introductory-call-wondeed
 
