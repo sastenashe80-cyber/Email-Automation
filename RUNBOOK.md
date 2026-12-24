@@ -173,3 +173,5 @@ of truth). Next targets: `leads/clipping_agency_clients_next.md`. Wording: `draf
    The price is $5,000 for 10 million verified views, and you only pay for views we deliver."
    then the signature. For rob.thomas@zuru.com the price is $3,400 for 10 to 15 million verified views until 7 January.
 4. Update the tracker (`Followed up <date>`), commit, push, report.
+5. After the 5 January run: disable the "clipping-agency clients (small batches)" scheduled task (`update_trigger`, enabled=false),
+   because its date pattern would otherwise fire again next December.
