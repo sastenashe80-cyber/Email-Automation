@@ -9,3 +9,4 @@ Skip: Polymarket, Underdog, Duel, Coinbase, Kick, Wispr (already emailed in othe
 2026-12-26 run: emailed UNO (Mattel) and Warner Music. Clay found nobody suitable at Cal.com, Linkme, Monkey Tilt, Proximity,
 HBO Max; it could not resolve PackDraw, Baller League, Freecash, Pacinos or Prime Video to the right company (needs a correct domain).
 Roobet (Guido Kirsch): Work Email lookup failed because Clay ran out of credits. Clay credits are empty: no more lookups until topped up.
+2026-12-27 run: Clay still out of credits (Work Email retry for Roobet failed again); nothing sent. No replies yet from the 26 Dec emails.
